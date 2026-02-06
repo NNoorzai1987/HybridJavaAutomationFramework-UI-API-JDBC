@@ -21,7 +21,7 @@ import static org.hamcrest.Matchers.equalTo;
 @FixMethodOrder(MethodSorters.NAME_ASCENDING)
 public class HardCodedExamples {
 
-    String baseURI = RestAssured.baseURI = "http://hrm.syntaxtechs.net/syntaxapi/api";
+    String baseURI = RestAssured.baseURI = "http://hrm.syntaxtechs.net/syntaxapi/api";//the URI is not correct
     //CRUD operations we perform
     String token = "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NTA5MDQwNTksImlzcyI6ImxvY2FsaG9zdCIsImV4cCI6MTc1MDk0NzI1OSwidXNlcklkIjoiNDM2NiJ9.2JAq5yRA8AlunIm8OMRAx2xuc_lYyKoQGmXOhOPQ3eQ";
     static String employee_id;
